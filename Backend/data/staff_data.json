@@ -1,0 +1,47 @@
+{
+  "admin": {
+    "ad_id": "001",
+    "role": "admin",
+    "name": "Admin",
+    "email": "admin@gmail.com",
+    "password": "Admin@123"
+  },
+  "staff": [
+    {
+      "st_id": "001",
+      "name": "John Doe",
+      "email": "john@gmail.com",
+      "phone": "9876543210",
+      "role": "Manager",
+      "username": "john123",
+      "password": "John@123"
+    },
+    {
+      "st_id": "002",
+      "name": "Ajana",
+      "email": "anjana@gmail.com",
+      "phone": "9876543111",
+      "role": "HR",
+      "username": "anjana01",
+      "password": "anjana@123"
+    },
+    {
+      "st_id": "003",
+      "name": "Anand_New",
+      "email": "AnandNew@gmail.com",
+      "phone": "9876543111",
+      "role": "Manager",
+      "username": "Anand01",
+      "password": "Anand@123"
+    },
+    {
+      "st_id": "004",
+      "name": "Tarun",
+      "email": "tarun@gmail.com",
+      "phone": "9777545568",
+      "role": "HR",
+      "username": "Tarun22",
+      "password": "tarun@123"
+    }
+  ]
+}
